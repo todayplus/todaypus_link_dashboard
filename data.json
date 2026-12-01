@@ -1,13 +1,13 @@
 {
   "my-food-map": {
     "url": "https://todayplus.github.io/my-food-map/",
-    "pushed": "2026-11-29T15:05:29Z",
+    "pushed": "2026-11-30T09:03:07Z",
     "repo": "https://github.com/todayplus/my-food-map",
     "title": "내 맛집 지도",
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:55:59.798Z"
+    "checked": "2026-12-01T08:46:14.284Z"
   },
   "d-day-app": {
     "url": "https://todayplus.github.io/d-day-app/",
@@ -17,7 +17,7 @@
     "autoDesc": "남은 날, 지난 날, 기념일을 세는 D-day 앱",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:55:59.844Z"
+    "checked": "2026-12-01T08:46:14.399Z"
   },
   "jhm-map": {
     "url": "https://todayplus.github.io/jhm-map/",
@@ -27,7 +27,7 @@
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:55:59.910Z"
+    "checked": "2026-12-01T08:46:14.459Z"
   },
   "Retirement-Pension-Guide": {
     "url": "https://todayplus.github.io/Retirement-Pension-Guide/",
@@ -37,27 +37,27 @@
     "autoDesc": "금융감독원 2026 퇴직연금 가이드북을 계산기로 옮긴 웹앱. 18문항 자가진단, 노후자금 역산, 세액공제 환급액, 연금수령한도 시뮬레이션.",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:55:59.980Z"
+    "checked": "2026-12-01T08:46:14.528Z"
   },
   "design-class-2026": {
     "url": "https://todayplus.github.io/design-class-2026/",
-    "pushed": "2026-11-23T04:03:39Z",
+    "pushed": "2026-12-01T03:02:41Z",
     "repo": "https://github.com/todayplus/design-class-2026",
     "title": "디자인 물품류별 물품목록 2026",
     "autoDesc": "특허청 디자인 물품류별 물품목록(2026) 웹 검색 서비스 — 류·군·물품 검색, 즐겨찾기, 일부심사 대상 확인",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:00.084Z"
+    "checked": "2026-12-01T08:46:14.710Z"
   },
   "gracian300": {
     "url": "https://todayplus.github.io/gracian300/",
-    "pushed": "2026-11-20T04:23:01Z",
+    "pushed": "2026-11-30T09:03:11Z",
     "repo": "https://github.com/todayplus/gracian300",
     "title": "그라시안의 잠언 300 — 세상을 사는 지혜",
     "autoDesc": "발타사르 그라시안 『신탁과 처세술』(1647) 300개 잠언의 해설과 현대적 예시",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:00.129Z"
+    "checked": "2026-12-01T08:46:14.776Z"
   },
   "concert-calendar": {
     "url": "https://todayplus.github.io/concert-calendar/",
@@ -67,17 +67,17 @@
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:00.185Z"
+    "checked": "2026-12-01T08:46:14.869Z"
   },
   "priority-review-guide": {
     "url": "https://todayplus.github.io/priority-review-guide/",
-    "pushed": "2026-11-10T01:37:00Z",
+    "pushed": "2026-12-01T05:21:41Z",
     "repo": "https://github.com/todayplus/priority-review-guide",
     "title": "우선심사 신청 길라잡이 (2026.11.1 기준)",
     "autoDesc": "지식재산처 발행 「누구나 따라하는 우선심사 신청 길라잡이」(2026. 11. 1. 기준) 웹앱 — 신청 절차, 요건, 증빙서류, FAQ를 모바일에서 쉽게 확인하세요.",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:00.259Z"
+    "checked": "2026-12-01T08:46:14.924Z"
   },
   "FSR_NOTE": {
     "url": "https://todayplus.github.io/FSR_NOTE/",
@@ -87,7 +87,7 @@
     "autoDesc": "개인 참고용 상품 요약과 상담 설계 도구 (비공식)",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:00.351Z"
+    "checked": "2026-12-01T08:46:15.012Z"
   },
   "harness-studio": {
     "url": "https://todayplus.github.io/harness-studio/",
@@ -97,17 +97,17 @@
     "autoDesc": "AI 에이전트 하네스를 배우고, 조립하고, 진단하는 오프라인 학습 앱. 15개 챕터 · 퀴즈 · 플래시카드 · 시나리오 랩 · 청사진 생성.",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:00.408Z"
+    "checked": "2026-12-01T08:46:15.094Z"
   },
   "forest-trails-50": {
     "url": "https://todayplus.github.io/forest-trails-50/",
-    "pushed": "2026-11-28T10:10:12Z",
+    "pushed": "2026-11-30T09:03:09Z",
     "repo": "https://github.com/todayplus/forest-trails-50",
     "title": "명품숲길 50선 · 산림청 국토녹화 50주년",
     "autoDesc": "산림청 국토녹화 50주년 기념 명품숲길 50선을 지역·레벨·길이로 찾아보고 즐겨찾기와 완주 기록을 남겨보세요.",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:00.465Z"
+    "checked": "2026-12-01T08:46:15.308Z"
   },
   "Patent-Application-Strategies-for-CEOs-and-Researchers": {
     "url": "https://todayplus.github.io/Patent-Application-Strategies-for-CEOs-and-Researchers/",
@@ -117,17 +117,17 @@
     "autoDesc": "지식재산처 발간 『CEO·연구자를 위한 특허출원 전략』 웹 가이드 — 돈이 되는 청구범위 작성부터 글로벌 특허확보까지 13개 이슈를 검색·즐겨찾기·QR 공유로 빠르게 찾아보세요.",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:00.535Z"
+    "checked": "2026-12-01T08:46:15.380Z"
   },
   "bizinfo": {
     "url": "https://todayplus.github.io/bizinfo/",
-    "pushed": "2026-11-29T11:59:22Z",
+    "pushed": "2026-11-30T11:43:43Z",
     "repo": "https://github.com/todayplus/bizinfo",
     "title": "기업마당 지원사업 공고 대시보드",
-    "autoDesc": "",
+    "autoDesc": "기업마당 지원사업 공고를 지원분야·지역·부처·마감임박·검색식으로 거르고 관심공고와 메모를 관리하는 대시보드",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:00.737Z"
+    "checked": "2026-12-01T08:46:15.483Z"
   },
   "KEIT_TIPA_KIAT": {
     "url": "https://todayplus.github.io/KEIT_TIPA_KIAT/",
@@ -137,7 +137,7 @@
     "autoDesc": "KEIT · TIPA · KIAT · KOITA · IRIS · KITIA 주요 공고 및 자료 페이지 바로가기",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:00.815Z"
+    "checked": "2026-12-01T08:46:15.532Z"
   },
   "Variable-Insurance-Practice-Test": {
     "url": "https://todayplus.github.io/Variable-Insurance-Practice-Test/",
@@ -147,7 +147,7 @@
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:00.990Z"
+    "checked": "2026-12-01T08:46:15.607Z"
   },
   "2026-Variable-Insurance-Textbook": {
     "url": "https://todayplus.github.io/2026-Variable-Insurance-Textbook/",
@@ -157,17 +157,17 @@
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:01.546Z"
+    "checked": "2026-12-01T08:46:16.148Z"
   },
   "sbiz24": {
     "url": "https://todayplus.github.io/sbiz24/",
-    "pushed": "2026-11-29T12:10:47Z",
+    "pushed": "2026-11-30T11:38:05Z",
     "repo": "https://github.com/todayplus/sbiz24",
     "title": "SBIZ_소상공인·중소기업 지원사업 대시보드",
     "autoDesc": "SBIZ_소상공인24 지원사업 통합조회 — 신청가능 공고를 마감 임박 순으로",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:01.600Z"
+    "checked": "2026-12-01T08:46:16.215Z"
   },
   "Tips-Operator-Insights": {
     "url": "https://todayplus.github.io/Tips-Operator-Insights/",
@@ -177,7 +177,7 @@
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:01.665Z"
+    "checked": "2026-12-01T08:46:16.309Z"
   },
   "List-of-Funding-and-Support-Announcement-Websites": {
     "url": "https://todayplus.github.io/List-of-Funding-and-Support-Announcement-Websites/",
@@ -187,7 +187,7 @@
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:01.718Z"
+    "checked": "2026-12-01T08:46:16.360Z"
   },
   "GN7_MANUAL": {
     "url": "https://todayplus.github.io/GN7_MANUAL/",
@@ -197,17 +197,17 @@
     "autoDesc": "그랜저 GN7 하이브리드 신차 인수 가이드(영업사원 설명 + 공식 매뉴얼 보충) + 스마트키 7개 버튼 사용법 (사진+표)",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:01.776Z"
+    "checked": "2026-12-01T08:46:16.428Z"
   },
   "IP-Office-Fee-Schedule": {
     "url": "https://todayplus.github.io/IP-Office-Fee-Schedule/",
-    "pushed": "2026-11-29T12:18:51Z",
+    "pushed": "2026-12-01T03:07:15Z",
     "repo": "https://github.com/todayplus/IP-Office-Fee-Schedule",
     "title": "지식재산처 수수료정보안내",
     "autoDesc": "특허로(patent.go.kr) 수수료정보안내를 반응형으로 재구성한 페이지입니다. 출원료, 등록료, 심판청구료, PCT/마드리드/헤이그 국제출원 수수료, 감면 안내를 검색하고 즐겨찾기 할 수 있습니다.",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:01.831Z"
+    "checked": "2026-12-01T08:46:16.607Z"
   },
   "invest-seoul": {
     "url": "https://todayplus.github.io/invest-seoul/",
@@ -217,7 +217,7 @@
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:01.888Z"
+    "checked": "2026-12-01T08:46:16.669Z"
   },
   "innobiz-mainbiz-venture": {
     "url": "https://todayplus.github.io/innobiz-mainbiz-venture/",
@@ -227,7 +227,7 @@
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:01.941Z"
+    "checked": "2026-12-01T08:46:16.723Z"
   },
   "food-master": {
     "url": "https://todayplus.github.io/food-master/",
@@ -237,7 +237,7 @@
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:01.994Z"
+    "checked": "2026-12-01T08:46:16.897Z"
   },
   "Scheduling-app": {
     "url": "https://todayplus.github.io/Scheduling-app/",
@@ -247,7 +247,7 @@
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:02.048Z"
+    "checked": "2026-12-01T08:46:16.936Z"
   },
   "MAS": {
     "url": "https://todayplus.github.io/MAS/",
@@ -257,7 +257,7 @@
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:02.103Z"
+    "checked": "2026-12-01T08:46:16.988Z"
   },
   "Innovative-Product-Designation-System": {
     "url": "https://todayplus.github.io/Innovative-Product-Designation-System/",
@@ -267,7 +267,7 @@
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:02.462Z"
+    "checked": "2026-12-01T08:46:17.046Z"
   },
   "PPS-Excellent-Product-Certification-System": {
     "url": "https://todayplus.github.io/PPS-Excellent-Product-Certification-System/",
@@ -277,7 +277,7 @@
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:02.604Z"
+    "checked": "2026-12-01T08:46:17.098Z"
   },
   "patent-trademark-design": {
     "url": "https://todayplus.github.io/patent-trademark-design/",
@@ -287,7 +287,7 @@
     "autoDesc": "특허·상표·디자인 우선심사, 일괄심사, 비밀디자인, 일부심사등록, 신속심사 제도 총정리",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:02.656Z"
+    "checked": "2026-12-01T08:46:17.148Z"
   },
   "TIPS": {
     "url": "https://todayplus.github.io/TIPS/",
@@ -297,7 +297,7 @@
     "autoDesc": "민간투자주도형 기술창업지원(TIPS) 2026년 개편 기준 — 사업 종류·지원 규모·매칭 조건 총정리",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:02.705Z"
+    "checked": "2026-12-01T08:46:17.394Z"
   },
   "TRADESECRET-GUIDE": {
     "url": "https://todayplus.github.io/TRADESECRET-GUIDE/",
@@ -307,7 +307,7 @@
     "autoDesc": "영업비밀 원본증명제도의 개요, 법적효력, 시스템 기능, 이용방식, 이용절차 및 요금 안내",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:02.754Z"
+    "checked": "2026-12-01T08:46:17.435Z"
   },
   "KESCROW-GUIDE": {
     "url": "https://todayplus.github.io/KESCROW-GUIDE/",
@@ -317,7 +317,7 @@
     "autoDesc": "기술자료 임치제도의 개요, 임치대상, 기대효과, 이용절차, 수수료 및 지원 안내",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:02.834Z"
+    "checked": "2026-12-01T08:46:17.482Z"
   },
   "sk-0730-doc": {
     "url": "https://todayplus.github.io/sk-0730-doc/",
@@ -327,7 +327,7 @@
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:02.882Z"
+    "checked": "2026-12-01T08:46:17.526Z"
   },
   "NET-GUIDE": {
     "url": "https://todayplus.github.io/NET-GUIDE/",
@@ -337,7 +337,7 @@
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:02.935Z"
+    "checked": "2026-12-01T08:46:17.589Z"
   },
   "NEP-GUIDE": {
     "url": "https://todayplus.github.io/NEP-GUIDE/",
@@ -347,7 +347,7 @@
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:02.986Z"
+    "checked": "2026-12-01T08:46:17.642Z"
   },
   "Insurance-Product-Categorization": {
     "url": "https://todayplus.github.io/Insurance-Product-Categorization/",
@@ -357,7 +357,7 @@
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:03.036Z"
+    "checked": "2026-12-01T08:46:17.853Z"
   },
   "2026-lips-program": {
     "url": "https://todayplus.github.io/2026-lips-program/",
@@ -367,6 +367,6 @@
     "autoDesc": "",
     "ok": true,
     "code": 200,
-    "checked": "2026-11-30T00:56:03.083Z"
+    "checked": "2026-12-01T08:46:17.910Z"
   }
 }
